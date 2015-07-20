@@ -1,0 +1,3 @@
+Um... Python Imaging Library doesn't work anymore...
+Can someone figure out how to print bitmaps?
+Greatly Appreciated!
